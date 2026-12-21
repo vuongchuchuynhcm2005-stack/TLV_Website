@@ -1,0 +1,119 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Thông tin liên hệ Công ty TNHH TM DV Trí Lực Việt.">
+    <meta name="theme-color" content="#ffffff">
+    <title>Liên hệ | TRÍ LỰC VIỆT</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <nav class="navbar navbar-expand-lg navbar-light bg-white">
+            <div class="container">
+                <a class="navbar-brand" href="index.html" aria-label="Trí Lực Việt - Trang chủ">
+                    <img src="images/logo/logo.webp" alt="Trí Lực Việt" class="header-logo">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar"
+                        aria-controls="mainNavbar" aria-expanded="false" aria-label="Mở menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="mainNavbar">
+                    <ul class="navbar-nav ms-auto align-items-lg-center">
+                        <li class="nav-item"><a class="nav-link " href="index.html">Trang chủ</a></li>
+                        <li class="nav-item"><a class="nav-link " href="about.html">Giới thiệu</a></li>
+                        <li class="nav-item"><a class="nav-link " href="services.html">Dịch vụ</a></li>
+                        <li class="nav-item"><a class="nav-link " href="projects.html">Dự án</a></li>
+                        <li class="nav-item"><a class="nav-link active" href="contact.html">Liên hệ</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="page-banner">
+            <div class="container">
+                <p class="eyebrow light-eyebrow">GET IN TOUCH</p>
+                <h1>Liên hệ với chúng tôi</h1>
+                <p>Kết nối với Trí Lực Việt để trao đổi về nhu cầu và giải pháp phù hợp cho dự án của bạn.</p>
+                <div class="breadcrumb-line"><a href="index.html">Trang chủ</a><span>/</span><span>Liên hệ</span></div>
+            </div>
+        </section>
+        <section class="section-padding">
+            <div class="container">
+                <div class="row g-5">
+                    <div class="col-lg-5">
+                        <p class="section-label">CONTACT INFORMATION</p>
+                        <h2 class="section-title">Kết nối cùng Trí Lực Việt</h2>
+                        <p class="section-description">Vui lòng liên hệ qua các thông tin dưới đây để trao đổi về dịch vụ và dự án.</p>
+                        <div class="contact-info-item"><span>ĐỊA CHỈ</span><p>Công ty TNHH TM DV Trí Lực Việt<br>158/46 Hoàng Hoa Thám, Phường Bảy Hiền, TP. Hồ Chí Minh</p></div>
+                        <div class="contact-info-item"><span>HOTLINE</span><p><a href="tel:+84982739739">0982 739 739</a></p></div>
+                        <div class="contact-info-item"><span>WEBSITE</span><p><a href="https://trilucviet.com" target="_blank" rel="noopener">trilucviet.com</a></p></div>
+                        <a class="btn-primary-custom" href="https://www.google.com/maps/search/?api=1&query=158%2F46%20Ho%C3%A0ng%20Hoa%20Th%C3%A1m%2C%20Ph%C6%B0%E1%BB%9Dng%20B%E1%BA%A3y%20Hi%E1%BB%81n%2C%20TP.%20H%E1%BB%93%20Ch%C3%AD%20Minh" target="_blank" rel="noopener">Xem chỉ đường ↗</a>
+                    </div>
+                    <div class="col-lg-7">
+                        <div class="contact-panel">
+                            <p class="section-label">PROJECT ENQUIRY</p>
+                            <h2 class="section-title">Gửi yêu cầu tư vấn</h2>
+                            <p class="section-description">Điền thông tin để chuẩn bị nội dung liên hệ. Biểu mẫu hiện chưa kết nối máy chủ hoặc email.</p>
+                            <form id="contactForm" novalidate>
+                                <div class="row g-3">
+                                    <div class="col-md-6"><label for="contactName" class="form-label">Họ và tên *</label><input id="contactName" name="name" class="form-control" type="text" placeholder="Nhập họ và tên" required></div>
+                                    <div class="col-md-6"><label for="contactPhone" class="form-label">Số điện thoại *</label><input id="contactPhone" name="phone" class="form-control" type="tel" placeholder="Nhập số điện thoại" required></div>
+                                    <div class="col-12"><label for="contactEmail" class="form-label">Email</label><input id="contactEmail" name="email" class="form-control" type="email" placeholder="name@example.com"></div>
+                                    <div class="col-12"><label for="contactSubject" class="form-label">Nội dung cần tư vấn</label><textarea id="contactSubject" name="message" class="form-control" rows="5" placeholder="Mô tả ngắn về nhu cầu của bạn"></textarea></div>
+                                    <div class="col-12"><button class="btn-primary-custom border-0" type="submit">Kiểm tra thông tin</button><p id="contactNotice" class="form-note" aria-live="polite"></p></div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="contact-map"><iframe title="Bản đồ vị trí Trí Lực Việt" src="https://www.google.com/maps?q=158%2F46%20Ho%C3%A0ng%20Hoa%20Th%C3%A1m%2C%20TP.%20H%E1%BB%93%20Ch%C3%AD%20Minh&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <img src="images/logo/logo.webp" alt="Trí Lực Việt" class="footer-logo">
+                    <p>Giải pháp thiết kế, sản xuất và thi công POSM, không gian bán lẻ và nội thất thương mại.</p>
+                </div>
+                <div class="col-lg-4">
+                    <h5>Liên kết</h5>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Trang chủ</a></li>
+                        <li><a href="about.html">Giới thiệu</a></li>
+                        <li><a href="services.html">Dịch vụ</a></li>
+                        <li><a href="projects.html">Dự án</a></li>
+                        <li><a href="contact.html">Liên hệ</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4">
+                    <h5>Thông tin liên hệ</h5>
+                    <p><strong>Công ty TNHH TM DV Trí Lực Việt</strong></p>
+                    <p>158/46 Hoàng Hoa Thám, Phường Bảy Hiền, TP. Hồ Chí Minh</p>
+                    <p>Hotline: <a href="tel:+84982739739">0982 739 739</a></p>
+                    <p>Website: <a href="https://trilucviet.com" target="_blank" rel="noopener">trilucviet.com</a></p>
+                </div>
+            </div>
+            <div class="footer-bottom">© 2026 Trí Lực Việt. All Rights Reserved.</div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
