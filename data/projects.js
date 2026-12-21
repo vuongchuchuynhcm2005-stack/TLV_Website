@@ -82,14 +82,14 @@ window.projects = [
         categoryName: "Retail",
         description: "Dự án trưng bày và quảng bá hình ảnh Chanel.",
         folder: "du-an-5_Chanel The Deck",
-        cover: "images/projects/du-an-5_Chanel The deck/du-an-5-danh-sach.jpg",
+        cover: "images/projects/du-an-5_Chanel The Deck/du-an-5-danh-sach.jpg",
         images: [
-            "images/projects/du-an-5_Chanel The deck/du-an-5-chi-tiet-1.jpg",
-            "images/projects/du-an-5_Chanel The deck/du-an-5-chi-tiet-2.jpg",
-            "images/projects/du-an-5_Chanel The deck/du-an-5-chi-tiet-3.jpg",
-            "images/projects/du-an-5_Chanel The deck/du-an-5-chi-tiet-4.jpg",
-            "images/projects/du-an-5_Chanel The deck/du-an-5-chi-tiet-5.jpg",
-            "images/projects/du-an-5_Chanel The deck/du-an-5-chi-tiet-6.jpg"
+            "images/projects/du-an-5_Chanel The Deck/du-an-5-chi-tiet-1.jpg",
+            "images/projects/du-an-5_Chanel The Deck/du-an-5-chi-tiet-2.jpg",
+            "images/projects/du-an-5_Chanel The Deck/du-an-5-chi-tiet-3.jpg",
+            "images/projects/du-an-5_Chanel The Deck/du-an-5-chi-tiet-4.jpg",
+            "images/projects/du-an-5_Chanel The Deck/du-an-5-chi-tiet-5.jpg",
+            "images/projects/du-an-5_Chanel The Deck/du-an-5-chi-tiet-6.jpg"
         ]
     },
 
