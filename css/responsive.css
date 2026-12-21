@@ -1,0 +1,193 @@
+﻿/* =========================================================
+   RESPONSIVE STYLES
+========================================================= */
+@media (max-width: 991.98px) {
+    .site-header .navbar {
+        min-height: 72px;
+    }
+
+    .site-header .navbar-collapse {
+        padding: 12px 0 16px;
+    }
+
+    .site-header .navbar-nav {
+        align-items: stretch !important;
+        gap: 0;
+    }
+
+    .site-header .nav-link {
+        padding: 11px 4px !important;
+    }
+
+        .site-header .nav-link::after {
+            right: auto;
+            left: 4px;
+            width: 35px;
+        }
+
+    .home-hero {
+        min-height: 590px;
+    }
+
+    .home-intro-image, .about-main-image {
+        height: 390px;
+    }
+
+    .project-card-image img {
+        height: 270px;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .section-padding {
+        padding: 62px 0;
+    }
+
+    .section-topline {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .home-hero {
+        min-height: 560px;
+        background-position: 58% center;
+    }
+
+    .home-hero-content {
+        padding-top: 75px;
+        padding-bottom: 95px;
+    }
+
+    .home-hero h1 {
+        font-size: clamp(39px, 10vw, 58px);
+        letter-spacing: -1.3px;
+    }
+
+    .hero-lead {
+        font-size: 15px;
+    }
+
+    .hero-bottom-note {
+        right: 20px;
+        left: 20px;
+        font-size: 8px;
+        letter-spacing: 1.2px;
+    }
+
+    .page-banner, .about-banner, .projects-banner, .services-banner {
+        padding: 78px 0 72px;
+        background-position: 58% center;
+    }
+
+        .page-banner h1, .about-banner h1, .projects-banner h1, .services-banner h1 {
+            font-size: clamp(37px, 10vw, 49px);
+        }
+
+    .home-intro-image, .about-main-image {
+        height: 310px;
+    }
+
+    .home-service-card > img {
+        height: 230px;
+    }
+
+    .customer-image-home {
+        margin-top: 20px;
+    }
+
+    .about-stats {
+        padding: 32px 0;
+    }
+
+    .stat-item strong {
+        font-size: 24px;
+    }
+
+    .stat-item span {
+        font-size: 11px;
+    }
+
+    .service-detail-section {
+        padding: 58px 0;
+    }
+
+    .service-gallery img {
+        height: 230px;
+    }
+
+    .project-toolbar {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .project-search input {
+        width: 100%;
+    }
+
+    .project-filters {
+        gap: 6px;
+    }
+
+    .filter-btn {
+        padding: 9px 12px;
+    }
+
+    .project-card-image img {
+        height: 260px;
+    }
+
+    .project-gallery-image {
+        height: 250px;
+    }
+
+    .project-detail-top {
+        padding: 48px 0 30px;
+    }
+
+    .project-detail-content {
+        padding: 42px 0 65px;
+    }
+
+    .project-main-image {
+        margin-bottom: 38px;
+    }
+
+    .contact-panel {
+        padding: 24px 18px;
+    }
+
+    .contact-map {
+        height: 300px;
+    }
+
+    .about-cta {
+        padding: 58px 18px;
+    }
+
+    .site-footer {
+        padding-top: 43px;
+    }
+}
+
+@media (max-width: 420px) {
+    .header-logo {
+        width: auto;
+        height: 56px;
+    }
+
+    .hero-actions {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .project-filters {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .filter-btn {
+        width: 100%;
+    }
+}
