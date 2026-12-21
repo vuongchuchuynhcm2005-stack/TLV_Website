@@ -81,7 +81,7 @@ window.projects = [
         category: "retail",
         categoryName: "Retail",
         description: "Dự án trưng bày và quảng bá hình ảnh Chanel.",
-        folder: "du-an-5_Dior summer",
+        folder: "du-an-5_Chanel The Deck",
         cover: "images/projects/du-an-5_Chanel The deck/du-an-5-danh-sach.jpg",
         images: [
             "images/projects/du-an-5_Chanel The deck/du-an-5-chi-tiet-1.jpg",
