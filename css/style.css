@@ -853,7 +853,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
     .about-cta h2 {
-        max-width: 850px;
+        max-width: 1000px;
         margin: 12px auto 15px;
         color: #fff;
         font-size: clamp(29px, 4vw, 43px);
